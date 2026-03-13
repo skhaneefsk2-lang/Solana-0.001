@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="te">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Solana SPL Token Create Fees - 2026 Update</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to bottom, #0f0c29, #302b63, #24243e);
+      color: #e0e0ff;
+      margin: 0;
+      padding: 20px;
+      line-height: 1.6;
+    }
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+      background: rgba(0,0,0,0.5);
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 0 20px rgba(138,43,226,0.5);
+    }
+    h1 {
+      text-align: center;
+      color: #a78bfa;
+      margin-bottom: 10px;
+    }
+    .subtitle {
+      text-align: center;
+      color: #c4b5fd;
+      margin-bottom: 30px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 20px 0;
+      background: rgba(255,255,255,0.08);
+    }
+    th, td {
+      padding: 14px;
+      text-align: left;
+      border-bottom: 1px solid rgba(255,255,255,0.15);
+    }
+    th {
+      background: rgba(138,43,226,0.3);
+      color: white;
+    }
+    .note {
+      background: rgba(255,193,7,0.2);
+      padding: 15px;
+      border-radius: 10px;
+      margin: 20px 0;
+      border-left: 5px solid #ffc107;
+    }
+    .very-low {
+      color: #00ff9d;
+      font-weight: bold;
+    }
+    footer {
+      text-align: center;
+      margin-top: 40px;
+      font-size: 0.9em;
+      color: #b0b0ff;
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+  <h1>Solanaలో SPL Token Create చేయడానికి Fees (2026)</h1>
+  <p class="subtitle">Minimal on-chain cost ≈ <span class="very-low">0.001 – 0.004 SOL</span> మాత్రమే!</p>
+
+  <table>
+    <tr>
+      <th>ఏమి చేస్తున్నాం</th>
+      <th>ఖర్చు (SOL)</th>
+      <th>వివరణ</th>
+    </tr>
+    <tr>
+      <td>Mint Account Create (Rent-exempt)</td>
+      <td>~0.0014 – 0.002 SOL</td>
+      <td>Token mint account కోసం storage rent (permanent)</td>
+    </tr>
+    <tr>
+      <td>Transaction Fees</td>
+      <td>~0.000005 SOL per signature</td>
+      <td>Base fee – చాలా తక్కువ (negligible)</td>
+    </tr>
+    <tr>
+      <td>Associated Token Account (optional)</td>
+      <td>~0.002 SOL</td>
+      <td>మొదటి టోకెన్ బ్యాలెన్స్ ఉంచడానికి</td>
+    </tr>
+    <tr>
+      <td><strong>Total Minimal Cost</strong></td>
+      <td><strong class="very-low">~0.001 – 0.004 SOL</strong></td>
+      <td>ఎటువంటి extra features (revoke, metadata) లేకుండా</td>
+    </tr>
+    <tr>
+      <td>Tools ఉపయోగిస్తే (Smithii, etc.)</td>
+      <td>0.3 – 0.6 SOL</td>
+      <td>Authorities revoke + metadata + liquidity pool setup</td>
+    </tr>
+  </table>
+
+  <div class="note">
+    <strong>ముఖ్య గమనిక:</strong><br>
+    • ఇది <strong>on-chain minimal cost</strong> మాత్రమే (CLI / code ద్వారా).<br>
+    • చాలా users 0.002 SOL కంటే తక్కువలోనే create చేస్తారు.<br>
+    • Freeze/Mint authority revoke చేస్తే +0.1–0.2 SOL అదనంగా అవుతుంది.<br>
+    • ధరలు network congestion బట్టి కొద్దిగా మారవచ్చు — కానీ ఎప్పుడూ చాలా తక్కువే!
+  </div>
+
+  <p style="text-align:center; margin-top:30px;">
+    ఈ page ని GitHubలో freeగా host చేయవచ్చు (GitHub Pages)!<br>
+    Star & Fork చేయండి → <a href="https://github.com/skhaneef/solana-token-fees" style="color:#c4b5fd;">github.com/skhaneef/solana-token-fees</a>
+  </p>
+</div>
+
+<footer>
+  Last updated: March 2026 • Real SOL fees are dynamic but always super low on Solana!
+</footer>
+
+</body>
+</html>
